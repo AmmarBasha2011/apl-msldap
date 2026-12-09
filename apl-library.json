@@ -1,20 +1,20 @@
 {
-  "name": "msldap",
-  "package": "msldap",
-  "version": "1.0.0",
-  "title": "مكتبة msldap — مكتبة msldap للغة APL للغة APL",
-  "description": "مكتبة msldap للغة APL. كلمات عربية للغة APL تلف حزمة msldap.",
-  "entry": "msldap_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "msldap"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "msldap"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-msldap"
+ "name": "msldap",
+ "package": "msldap",
+ "version": "1.0.0",
+ "title": "مكتبة msldap للغة APL",
+ "description": "مكتبة msldap للغة APL. كلمات عربية للغة APL تلف حزمة msldap.",
+ "entry": "msldap_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "msldap"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "msldap"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-msldap"
 }
